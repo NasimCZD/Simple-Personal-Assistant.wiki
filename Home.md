@@ -126,6 +126,9 @@ _C=2.0_: The inverse of regularization strength. This slightly higher-than-defau
 
 * If the intent requires a dynamic action, ensure the corresponding elif block is added to the get_response function in assistant.py. 
 
+
+***
+
 **Future Expansion Ideas**
  
 **Multi-Turn Dialogue:** Implement a last_intent variable to manage conversational context. 
