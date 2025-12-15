@@ -39,7 +39,7 @@ This page details the environment setup and execution steps for the end-user.
 
 **a. Clone the Repository:**
 Bash 
-> > > git clone [Your GitHub Repository Link] cd Simple-Personal-Assistant 
+> > > git clone https://github.com/NasimCZD/Simple-Personal-Assistant.wiki.git cd Simple-Personal-Assistant 
 
 **b. Create and Activate Virtual Environment:**
 Bash 
@@ -76,11 +76,16 @@ Bash
 
 **4. Test Phrases**
 
-**Intent**``            **Example Phrase**             **Expected Result**
-greeting                Hi                                there A friendly response. 
-check_time            What time is it                      Current system time. 
-set_reminder          Remind me to check email at 2pm      A reminder confirmation. 
-check_weather         Weather in London                    Real- time weather data for London. 
+**Intent**>> > > > > > **Example Phrase**> > > > > > > > > > > > **Expected Result**
+
+greeting> > > > > > > Hi> > > > > > > > > > > > > > > > > > > > there A friendly response. 
+
+check_time> > > > > > What time is it> > > > > > > > > > > > > >Current system time. 
+
+set_reminder> > > > > Remind me to check email at 2pm> > > > > >A reminder confirmation. 
+
+check_weather> > > > >Weather in London> > > > > > > > > > > > >Real- time weather data for London. 
+
 
 
 ***
